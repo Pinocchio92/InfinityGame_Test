@@ -1,0 +1,638 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\managers\\connectionchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\connectionchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\managers\\uicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\uicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|c:\\users\\muham\\desktop\\gitdemos\\energy-antistressloop\\assets\\scripts\\managers\\soundmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\soundmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|c:\\users\\muham\\desktop\\gitdemos\\energy-antistressloop\\assets\\scripts\\managers\\datahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\datahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\data\\gamesavedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\data\\gamesavedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\managers\\gamedrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\gamedrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\node\\nodebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\node\\nodebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\interface\\iconnectionchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interface\\iconnectionchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\node\\squarenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\node\\squarenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\node\\hexnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\node\\hexnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\managers\\savemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\savemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\interface\\inodefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interface\\inodefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\NodeFactoryBase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\Node\\NodeFactoryBase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\node\\hexanodefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\node\\hexanodefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\nodedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\datacontainer\\nodedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\checkconnectionstrategies\\simplecheckconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\checkconnectionstrategies\\simplecheckconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\managers\\amplitudemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\amplitudemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\interface\\icheckconnectionstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interface\\icheckconnectionstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\levels\\leveldata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\datacontainer\\levels\\leveldata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\editor\\leveldesigner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\datacontainer\\editor\\leveldesigner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\levels\\pallet\\griditempallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\datacontainer\\levels\\pallet\\griditempallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\levels\\pallet\\griditempreset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\datacontainer\\levels\\pallet\\griditempreset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\editor\\griditempresets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\datacontainer\\editor\\griditempresets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\node\\squarenodefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\node\\squarenodefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\editor\\levelgriddrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:1:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\datacontainer\\editor\\levelgriddrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\gamelevels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\datacontainer\\gamelevels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\editor\\levelgriddrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:2:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\datacontainer\\editor\\levelgriddrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\grid\\hexgridlayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\grid\\hexgridlayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\interface\\igridlayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interface\\igridlayout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\scripts\\interface\\irotateableitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A675FF5-94A3-0B25-2178-3BE77CBDF8D0}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interface\\irotateableitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\UIController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\UIController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\SoundManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SoundManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\NodeInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\NodeInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|c:\\users\\muham\\desktop\\gitdemos\\energy-antistressloop\\assets\\datacontainer\\editor\\griddirectionutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:1:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\datacontainer\\editor\\griddirectionutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:3:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\assets\\datacontainer\\editor\\levelgriddrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:3:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\datacontainer\\editor\\levelgriddrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|c:\\users\\muham\\desktop\\gitdemos\\energy-antistressloop\\assets\\datacontainer\\editor\\griddirectionutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:2:0:{317227FB-9518-E61C-4E12-47852828243C}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\datacontainer\\editor\\griddirectionutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UIController.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\UIController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UIController.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\UIController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T00:06:26.918Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LevelDesigner.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\LevelDesigner.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Editor\\LevelDesigner.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\LevelDesigner.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Editor\\LevelDesigner.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAYwI8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T23:28:50.642Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LevelGridDrawer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAwAkBAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T23:27:47.689Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GridItemPresets.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\GridItemPresets.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Editor\\GridItemPresets.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\GridItemPresets.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Editor\\GridItemPresets.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:02:37.7Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "NodeInput.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\NodeInput.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NodeInput.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\NodeInput.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NodeInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T03:01:30.904Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LevelGridDrawer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAUwDcBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T23:27:47.689Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LevelData.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Levels\\LevelData.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Levels\\LevelData.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Levels\\LevelData.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Levels\\LevelData.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T23:45:54.305Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NodeData.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\NodeData.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\NodeData.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\NodeData.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\NodeData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T23:49:37.798Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LevelGridDrawer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Editor\\LevelGridDrawer.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAYwDcBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T23:27:47.689Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NodeFactoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\NodeFactoryBase.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Node\\NodeFactoryBase.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\NodeFactoryBase.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Node\\NodeFactoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T23:42:35.584Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SquareNode.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\SquareNode.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Node\\SquareNode.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\SquareNode.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Node\\SquareNode.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAEwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T00:42:43.298Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConnectionChecker.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\ConnectionChecker.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\ConnectionChecker.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\ConnectionChecker.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\ConnectionChecker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:46:14.104Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NodeBase.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\NodeBase.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Node\\NodeBase.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\NodeBase.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Node\\NodeBase.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwGYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T12:33:25.305Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameDrawer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\GameDrawer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\GameDrawer.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\GameDrawer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\GameDrawer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T23:42:00.665Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SimpleCheckConnection.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\CheckConnectionStrategies\\SimpleCheckConnection.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CheckConnectionStrategies\\SimpleCheckConnection.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\CheckConnectionStrategies\\SimpleCheckConnection.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CheckConnectionStrategies\\SimpleCheckConnection.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAwGMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T00:09:10.57Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UIController.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\UIController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\UIController.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\UIController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\UIController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAvwDYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T17:21:03.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataHandler.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\DataHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\DataHandler.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\DataHandler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\DataHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T21:46:19.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SoundManager.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\SoundManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\SoundManager.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\SoundManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\SoundManager.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwCoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T18:11:06.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameSaveData.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Data\\GameSaveData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Data\\GameSaveData.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Data\\GameSaveData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Data\\GameSaveData.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T18:46:52.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HexNode.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\HexNode.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Node\\HexNode.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\HexNode.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Node\\HexNode.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADgvyIAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T02:14:13.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\GameManager.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\GameManager.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAjwC8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T23:41:51.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "INodeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\INodeFactory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interface\\INodeFactory.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\INodeFactory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interface\\INodeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T12:31:41.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HexaNodeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\HexaNodeFactory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Node\\HexaNodeFactory.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\HexaNodeFactory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Node\\HexaNodeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T23:57:31.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IConnectionChecker.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\IConnectionChecker.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interface\\IConnectionChecker.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\IConnectionChecker.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interface\\IConnectionChecker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:37:11.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SaveManager.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\SaveManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\SaveManager.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\SaveManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\SaveManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T18:48:06.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SquareNodeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\SquareNodeFactory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Node\\SquareNodeFactory.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Node\\SquareNodeFactory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Node\\SquareNodeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T23:40:42.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GridItemPreset.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Levels\\Pallet\\GridItemPreset.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Levels\\Pallet\\GridItemPreset.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Levels\\Pallet\\GridItemPreset.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Levels\\Pallet\\GridItemPreset.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T17:04:58.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GridItemPallet.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Levels\\Pallet\\GridItemPallet.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Levels\\Pallet\\GridItemPallet.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Levels\\Pallet\\GridItemPallet.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Levels\\Pallet\\GridItemPallet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T10:59:11.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICheckConnectionStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\ICheckConnectionStrategy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interface\\ICheckConnectionStrategy.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\ICheckConnectionStrategy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interface\\ICheckConnectionStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T21:41:49.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AmplitudeManager.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\AmplitudeManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\AmplitudeManager.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Managers\\AmplitudeManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\AmplitudeManager.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwB4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T03:21:20.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GameLevels.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\GameLevels.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\GameLevels.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\GameLevels.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\GameLevels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T03:15:04.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IGridLayout.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\IGridLayout.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interface\\IGridLayout.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\IGridLayout.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interface\\IGridLayout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T00:21:14.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HexGridLayout.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Grid\\HexGridLayout.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Grid\\HexGridLayout.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Grid\\HexGridLayout.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Grid\\HexGridLayout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T00:22:44.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GridDirectionUtility.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\GridDirectionUtility.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Editor\\GridDirectionUtility.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\GridDirectionUtility.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Editor\\GridDirectionUtility.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwCgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:40:13.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GridDirectionUtility.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\GridDirectionUtility.cs",
+              "RelativeDocumentMoniker": "Assets\\DataContainer\\Editor\\GridDirectionUtility.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\DataContainer\\Editor\\GridDirectionUtility.cs",
+              "RelativeToolTip": "Assets\\DataContainer\\Editor\\GridDirectionUtility.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwCgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:40:13.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SoundManager.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\SoundManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SoundManager.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\SoundManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SoundManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T00:05:58.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IRotateAbleItem.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\IRotateAbleItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interface\\IRotateAbleItem.cs",
+              "ToolTip": "C:\\Users\\muham\\Desktop\\GitDemos\\Energy-AntiStressLoop\\Assets\\Scripts\\Interface\\IRotateAbleItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interface\\IRotateAbleItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T14:49:58.087Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

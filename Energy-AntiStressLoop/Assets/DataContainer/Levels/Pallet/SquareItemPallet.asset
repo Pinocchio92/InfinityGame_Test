@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6eeb5c0d5324bf4780ded95cbd80f18, type: 3}
+  m_Name: SquareItemPallet
+  m_EditorClassIdentifier: Assembly-CSharp::GridItemPalette
+  GridType: 90
+  Items:
+  - {fileID: 11400000, guid: 5b9bf24fb09f00243bc087b01f159d10, type: 2}
+  - {fileID: 11400000, guid: ded7dda66cef80141bbd3957ff57a527, type: 2}
+  - {fileID: 11400000, guid: 5e29f579ab6642a45a21c41cebf32e23, type: 2}
+  - {fileID: 11400000, guid: e4d095420c2accf4bbb4f3a728abb184, type: 2}
+  - {fileID: 11400000, guid: 8dad6308e80351140896bc32b32ab6c2, type: 2}
+  - {fileID: 11400000, guid: 48dd6d05c0d5ce04196e5f3b818c2f23, type: 2}
+  - {fileID: 11400000, guid: 573f0dba4bbc827418d71636572f675e, type: 2}
+  - {fileID: 11400000, guid: 5d58406001bc2024abbf299f780734ef, type: 2}
+  - {fileID: 11400000, guid: 94f516c5e9a21cc41814b5dafe6f024f, type: 2}
+  - {fileID: 11400000, guid: 2fc304914f8eb8744aed4fa66a28c6f7, type: 2}
+  - {fileID: 11400000, guid: 137c148913b2f31428eba31c37e1e9c3, type: 2}

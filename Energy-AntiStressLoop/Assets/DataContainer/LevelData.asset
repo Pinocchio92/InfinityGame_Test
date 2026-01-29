@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50eef526836bf114289af0bf5a420600, type: 3}
+  m_Name: LevelData
+  m_EditorClassIdentifier: 
+  Levels:
+  - {fileID: 11400000, guid: 63dec5625c984604c9d79143d97a75bb, type: 2}
+  - {fileID: 11400000, guid: 77828f383d10fc246baac7af8187e239, type: 2}
+  - {fileID: 11400000, guid: 90e535c8047bd7447bb65d00d69e0314, type: 2}
+  - {fileID: 11400000, guid: 327201fcfb941864ebd5997541b1e44b, type: 2}
+  - {fileID: 11400000, guid: 0eb54249b4e7b5443a4cf9228536321d, type: 2}
+  - {fileID: 11400000, guid: 976b9ba561c35624ab74b8590fc01e1c, type: 2}
+  - {fileID: 11400000, guid: 491aec9a16fdcf9448eb715d7357abd1, type: 2}
+  - {fileID: 11400000, guid: 774def152d8848f45bcbe4256725cc46, type: 2}
+  - {fileID: 11400000, guid: ef367281a0c75014583924ac7fef6b39, type: 2}
+  - {fileID: 11400000, guid: c1c15440741448349918de0c1cdd00f7, type: 2}

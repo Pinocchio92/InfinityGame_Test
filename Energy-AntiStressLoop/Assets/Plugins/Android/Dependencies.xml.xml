@@ -1,0 +1,25 @@
+<dependencies>
+    <androidPackage spec="com.amplitude:android-sdk:2.+">
+        <repositories>
+            <repository>https://maven.google.com</repository>
+        </repositories>
+    </androidPackage>
+
+    <androidPackage spec="org.jetbrains.kotlin:kotlin-stdlib:1.7.10">
+        <repositories>
+            <repository>https://maven.google.com</repository>
+        </repositories>
+    </androidPackage>
+
+    <androidPackage spec="com.squareup.okhttp3:okhttp:4.2.2">
+        <repositories>
+            <repository>https://maven.google.com</repository>
+        </repositories>
+    </androidPackage>
+
+    <androidPackage spec="com.squareup.okio:okio:2.2.2">
+        <repositories>
+            <repository>https://maven.google.com</repository>
+        </repositories>
+    </androidPackage>
+</dependencies>
